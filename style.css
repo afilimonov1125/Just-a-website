@@ -1,0 +1,25 @@
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 20px; /* Размер основного шрифта в <p></p>  */
+    background-color: #000000; /* Цвет фона веб-страницы */
+    color: #ffffff; /* Цвет основного текста */ 
+}
+h1{
+    color: #00a800; /* Цвет заголовка */
+    font-size: 100px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+    animation: color-change 3s infinite; /*анимация*/
+}
+@keyframes color-change {
+  0%   { color: #00a800; }
+  50%  { color: #9f9f9f; }
+  100% { color: #00a800; }
+}
+#animated{
+    animation: h2color-change 3s infinite; /*анимация*/
+}
+@keyframes h2color-change {
+    0% { color: white}
+    50% { color: rgb(157, 206, 157)}
+    100% {color: white}
+}
